@@ -105,6 +105,7 @@ This is a template for creating a new project using [Clean Architecture](https:/
 - [Docker](https://www.docker.com/get-started/) / [Podman](https://podman.io/get-started) / [OrbStack](https://orbstack.dev/)
 - [.NET 11 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/11.0)
 - [Aspire CLI](https://aspire.dev/get-started/install-cli/)
+- Optional, for AI coding agents: the [Aspire skills plugin](https://aspire.dev/get-started/aspire-skills/) (`aspire@aspire-skills`) is enabled at project scope in `.claude/settings.json` (Claude Code) and `.github/copilot/settings.json` (GitHub Copilot), so the agent fetches it from `microsoft/aspire-skills` through its own plugin system. For OpenCode, or to enable it for all your repos, run `aspire agent init` and pick your agent and scope.
 
 ### Installing the Template
 

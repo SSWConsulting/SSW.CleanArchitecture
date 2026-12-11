@@ -25,6 +25,8 @@ aspire run
 
 Aspire handles database provisioning, migrations, and seeding automatically. API available at `https://localhost:7255/scalar/v1`.
 
+To operate the AppHost (start, wait on resources, read logs and traces), use the `aspire` skill from the official Aspire plugin (`aspire@aspire-skills`). It's enabled for this repo in `.claude/settings.json` and `.github/copilot/settings.json`; for any other agent, run `aspire agent init`. Don't copy Aspire skills into the repo.
+
 ## Further Reading
 
 - Implementation patterns (commands, queries, domain entities, endpoints, conventions, migrations) → `src/AGENTS.md`
