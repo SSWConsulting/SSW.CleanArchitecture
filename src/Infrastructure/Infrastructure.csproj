@@ -21,6 +21,9 @@
     <!-- Lifts KubernetesClient above the vulnerable 15.0.1 that AspNetCore.HealthChecks.UI pulls in
          (GHSA-w7r3-mgwf-4mqq). -->
     <PackageReference Include="KubernetesClient" />
+    <!-- Lifts Microsoft.Bcl.Cryptography above the vulnerable 11.0.0 that the EF Core SQL Server stack
+         pulls in (GHSA-jhxf-6qff-p2jg). -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
 
     <PackageReference Include="Microsoft.Extensions.Http.Resilience"/>
     <PackageReference Include="Microsoft.Extensions.ServiceDiscovery"/>
