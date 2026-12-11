@@ -15,6 +15,9 @@
     <PackageReference Include="Aspire.Hosting.Azure.AppService" />
     <PackageReference Include="Aspire.Hosting.Azure.Sql" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" />
+    <!-- Lifts Microsoft.Bcl.Cryptography above the vulnerable 10.0.15 that Aspire.Hosting.Azure.Sql
+         pulls in (GHSA-jhxf-6qff-p2jg). -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
   </ItemGroup>
 
   <!-- WebApi and MigrationService are registered by path with AddDotnetProject, which builds
