@@ -33,6 +33,10 @@
     <PackageVersion Include="MediatR.Contracts" Version="2.0.1" />
     <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="11.0.0"/>
     <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="11.0.0"/>
+    <!-- Transitive via the SQL Server stack: Aspire.Hosting.Azure.Sql pulls 10.0.15 into the AppHost and
+         the EF Core SQL Server packages resolve 11.0.0 elsewhere. Referenced directly from Infrastructure and
+         AppHost to clear NU1903 (GHSA-jhxf-6qff-p2jg, high severity). Drop once the parents resolve 11.0.1+. -->
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="11.0.1"/>
     <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="11.0.0"/>
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.0">
       <PrivateAssets>all</PrivateAssets>
